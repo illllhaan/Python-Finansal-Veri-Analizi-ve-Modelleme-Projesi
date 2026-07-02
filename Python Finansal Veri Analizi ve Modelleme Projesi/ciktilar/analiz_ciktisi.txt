@@ -1,0 +1,18 @@
+ANALIZ CIKTISI
+----------------------------------------
+Toplam gelir: 54000.0
+Toplam gider: 20750.0
+Bakiye: 33250.0
+
+AYLIK ANALIZ
+tip        gelir   gider   bakiye
+ay                               
+2026-01  17500.0  6250.0  11250.0
+2026-02  19500.0  7000.0  12500.0
+2026-03  17000.0  7500.0   9500.0
+
+NUMPY ISTATISTIKLERI
+ortalama: 6795.45
+minimum: 1250.00
+maksimum: 17000.00
+standart_sapma: 5807.15
