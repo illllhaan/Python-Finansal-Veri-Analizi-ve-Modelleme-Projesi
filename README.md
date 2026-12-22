@@ -1,41 +1,39 @@
-# 📊 Python Finansal Veri Analizi ve Modelleme Projesi
+# Kişisel Finans ve Harcama Takip Sistemi
 
-Bu proje, bir işletmenin veya kurumun finansal verilerini analiz etmek, modellemek ve sonuçları anlamlı grafiklere dönüştürmek amacıyla Python ile geliştirilmiş kapsamlı bir veri analizi çalışmasıdır. 
+Gelir ve giderleri kaydeden, CSV'de saklayan, analiz edip grafiğe döken modüler Python konsol uygulaması. Python Programlama II dersi final projesidir.
 
-Modüler bir yaklaşımla tasarlanan bu sistem; veri setlerinin okunmasından finansal hesaplamalara, sonuçların metin tabanlı raporlanmasından görselleştirilmesine kadar uçtan uca bir analiz süreci sunar.
+![Gelir gider grafiği](Python%20Finansal%20Veri%20Analizi%20ve%20Modelleme%20Projesi/grafikler/aylik_grafik.png)
 
----
+## Özellikler
 
-## 🚀 Öne Çıkan Özellikler
+- Gelir ve gider ekleme, listeleme, silme
+- CSV'ye kaydetme ve CSV'den okuma
+- pandas ile toplam, bakiye ve aylık analiz
+- NumPy ile ortalama, minimum, maksimum ve standart sapma
+- Matplotlib ile aylık, gelir-gider ve pasta grafikleri
 
-- **Modüler Mimari:** Proje; dosya işlemleri, analiz, finansal modelleme ve görselleştirme olarak ayrı modüllere bölünerek temiz kod (clean code) prensiplerine uygun yazılmıştır.
-- **Otomatik Raporlama:** Analiz sonuçları sistem tarafından otomatik olarak `ciktilar` klasörüne metin belgesi (`analiz_ciktisi.txt`) olarak aktarılır.
-- **Detaylı Görselleştirme:** Veriler üzerinden aylık trend grafikleri, gelir-gider bar grafikleri ve oranları gösteren pasta grafikler oluşturularak `grafikler` klasörüne kaydedilir.
-- **Jupyter Notebook Desteği:** Kodların adım adım çalıştırılıp test edilebilmesi için `main.ipynb` dosyası içerir.
+## Modüller
 
----
+| Dosya | Görevi |
+|---|---|
+| `main.ipynb` | Örnek çalışma ve uygulamanın başlatılması |
+| `finans_modeli.py` | `Islem` sınıfı |
+| `islem_yonetimi.py` | Ekleme, listeleme, silme |
+| `dosya_islemleri.py` | CSV okuma ve yazma |
+| `analiz.py` | pandas ve NumPy analizleri |
+| `gorsellestirme.py` | Grafikler |
+| `utils.py` | Menü, girdi kontrolü, ID üretme |
 
-## 📂 Proje Yapısı ve Dosyalar
+## Çalıştırma
 
-Proje içerisindeki dizin ve dosyaların görevleri aşağıda listelenmiştir:
+```bash
+cd "Python Finansal Veri Analizi ve Modelleme Projesi"
+pip install -r requirements.txt notebook
+jupyter notebook main.ipynb
+```
 
-```text
-ilhan_yigit_kocadere_YBS_24903001_PythonProje/
-│
-├── 📄 main.ipynb              # Projenin adım adım test edildiği ve çalıştırıldığı ana defter
-├── 📄 analiz.py               # Veri setleri üzerindeki temel istatistiksel analiz fonksiyonları
-├── 📄 finans_modeli.py        # Finansal metriklerin ve algoritmaların hesaplandığı modül
-├── 📄 dosya_islemleri.py      # CSV dosyalarının okunması ve raporların kaydedilmesi
-├── 📄 gorsellestirme.py       # Matplotlib/Seaborn kullanılarak grafiklerin oluşturulması
-├── 📄 islem_yonetimi.py       # Modüller arası koordinasyonu sağlayan yönetim dosyası
-├── 📄 utils.py                # Sistemin genelinde kullanılan yardımcı fonksiyonlar
-├── 📄 verileri.csv            # Projede kullanılan örnek ham finansal veri seti
-├── 📄 requirements.txt        # Projenin çalışması için gereken Python kütüphaneleri
-│
-├── 📁 ciktilar/               # Programın ürettiği analiz raporları
-│   └── analiz_ciktisi.txt
-│
-└── 📁 grafikler/              # Oluşturulan görsel çıktıların kaydedildiği dizin
-    ├── aylik_grafik.png
-    ├── gelir_gider_bar.png
-    └── pasta_grafik.png
+Hücreleri sırayla çalıştır. Konsol menüsü için son hücredeki `uygulamayi_calistir()` satırının yorumunu kaldır.
+
+## Geliştirici
+
+İlhan Yiğit Kocadere, Kapadokya Üniversitesi, Yönetim Bilişim Sistemleri
